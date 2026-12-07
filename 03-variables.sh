@@ -1,7 +1,7 @@
 #!/bin/bash
 
-PERSON1=ramesh  # no space between value and =
-PERSON2=suresh
+PERSON1=TRUMP  # no space between value and =
+PERSON2=PUTIN
 
 echo "$PERSON1 :: Hi $PERSON2 how are you doing"
 echo "$PERSON2 :: i am good $PERSON1 what about you"
