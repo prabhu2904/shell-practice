@@ -12,3 +12,4 @@ echo "total is: $SUM"
 FRUITS=("Apple"  "Banana" "Pomo")
 
 echo "fruits are: ${FRUITS[@]}"
+echo "first is:${FRUITS[0]}"
