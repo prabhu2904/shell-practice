@@ -6,3 +6,9 @@ NUM2=200
 SUM=$(($NUM1+$NUM2))
 
 echo "total is: $SUM"
+
+#Array
+
+FRUITS=("Apple"  "Banana" "Pomo")
+
+echo "fruits are: $FRUITS@"
