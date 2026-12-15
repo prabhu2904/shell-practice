@@ -9,4 +9,5 @@ echo "present working dir: $PWD"
 echo "Who is running script: $USER"
 echo "Home dir of current user: $home"
 echo "PID of this script: $$"
-sleep 100
+sleep 100 &
+echo "PID of recently executed backgroung process: $!"
