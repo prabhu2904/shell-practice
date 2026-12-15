@@ -1,6 +1,6 @@
 #!/bin/bash
 
-START_TIME=$(date)
+START_TIME=$(date +%s)
 
 echo "script executed at: $START_TIME"
 
