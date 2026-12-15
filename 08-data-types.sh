@@ -5,4 +5,4 @@ NUM2=200
 
 SUM=$((NUM1+NUM2))
 
-echo "total is: $SUM
+echo "total is: $SUM"
