@@ -14,4 +14,5 @@ FRUITS=("Apple"  "Banana" "Pomo")
 echo "fruits are: ${FRUITS[@]}"
 echo "first is:${FRUITS[0]}"
 echo "SECOND fruit is : ${FRUITS[1]}"
+echo "third fruit is : ${FRUITS[2]}"
 
