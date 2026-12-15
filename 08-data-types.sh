@@ -11,4 +11,4 @@ echo "total is: $SUM"
 
 FRUITS=("Apple"  "Banana" "Pomo")
 
-echo "fruits are: ${FRUITS{@}"
+echo "fruits are: ${FRUITS[@]}"
