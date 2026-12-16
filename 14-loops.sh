@@ -23,5 +23,5 @@ VALIDATE(){
 for package in $@ # 14-loops.sh nginx mysql nodesjs
 do
    dnf install $package -y &>>$LOGS_FILE
-   VALIDATE $? "$package intallation" &>>$LOGS_FILE
+   VALIDATE $? "$package intallation"
 done
