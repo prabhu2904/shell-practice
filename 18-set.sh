@@ -35,6 +35,6 @@ do
       dnf install $package -y &>>$LOGS_FILE
       VALIDATE $? "$package intallation"
   else
-      echo "$package already installed , skipping"
+      echo -e "$G $package already installed $N, $Y skipping $N"
    fi   
 done
