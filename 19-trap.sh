@@ -1,7 +1,7 @@
 #!/bin/bash
 
 set -e
-trap 'echo "something is wrong"' ERR
+trap 'echo "There is an error in $LINENO, Command: $BASH_COMMAND"' ERR
 
 
 echo  "Hello World"
