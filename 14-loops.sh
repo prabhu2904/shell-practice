@@ -20,8 +20,8 @@ VALIDATE(){
     fi
 }
 
-for i in $@ 
+for package in $@ 
 do
-   dnf install $i -y
-   VALIDATE $? "$i intallation"
+   dnf install $package -y
+   VALIDATE $? "$package intallation"
 done
